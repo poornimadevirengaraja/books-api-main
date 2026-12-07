@@ -1,0 +1,47 @@
+1. npm init -y
+2. npm install express
+3. npm install swagger-ui-express swagger-jsdoc
+
+==============================================
+1.  Create a repository in Github
+2. Create a new project folder on your local machine
+3. clone the repository to your local machine using `git clone <repository-url>`
+4. Navigate to the project folder using `cd <project-folder>`in vs code terminal
+5. Initialize a new Node.js project using `npm init -y`
+6. Install Express.js using `npm install express`
+7. Create a new file named `index.js` in the project folder
+8. Open `index.js` and set up a basic Express server:
+9. To run node server, use the command `node node "c:\Gitcode\APITesting\BOOKS_API\index.js"` in the terminal
+10. server started message will be displayed in the terminal
+11. click on the link provided in the terminal to open the server in your browser
+12. press ctrl+c to stop the server when you are done testing
+================================================================
+How to create a "api docs json file" using swagger-jsdoc and swagger-ui-express:
+=================================================================================
+Router/books.js file, index.js file and data.js file used here:
+---------------------------------------------------------------
+1. Install swagger-ui-express and swagger-jsdoc packages using `npm install swagger-ui-express swagger-jsdoc`
+2. Create a new folder named `Routes` in the project folder
+3. Create a new file named `books.js` inside the `Routes` folder
+4. Open `books.js` and define your API routes for books (e.g., GET, POST, PUT, DELETE)
+5. Create a new file named `swagger.js` in the project folder
+6. Open `swagger.js` and set up the Swagger configuration using swagger-jsdoc
+7. In `index.js`, import the Swagger configuration and set up the Swagger UI middleware using swagger-ui-express'
+8. Start the server and access the Swagger UI documentation by navigating to `http://localhost:<port>/api-docs` in your browser
+9. You should see the Swagger UI interface displaying your API documentation based on the routes defined in `books.js`
+10. You can now test your API endpoints directly from the Swagger UI interface
+11. To generate the OpenAPI specification in JSON format, you can use the Swagger UI interface to export the documentation as a JSON file
+12. Save the exported JSON file to your project folder for future reference or sharing with others
+
+
+================================================================
+How to import an open API specification into Postman: []
+===========================================
+1. Open Postman application
+2. Click on the "Import" button located in the top left corner of the Postman interface
+3. In the Import dialog, select the "Link" tab
+4. Paste the URL of the OpenAPI specification (e.g., Swagger or OpenAPI JSON/YAML file) into the input field
+5. Click the "Continue" button to proceed with the import
+6. Postman will analyze the OpenAPI specification and display a summary of the imported API endpoints
+7. Review the imported endpoints and click the "Import" button to add them to your Postman workspace
+======================================================================

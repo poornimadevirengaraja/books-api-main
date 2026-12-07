@@ -21,8 +21,13 @@ app.use(express.json());
 
 const booksRouter = require("./routes/books");
 app.use("/books", booksRouter);
-
+// swagger UI setup
 app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+// Serve the raw Swagger JSON specification
+app.use("/api-docs.json", (req, res) => {
+  res.setHeader("Content-Type", "application/json");
+  res.send(swaggerSpec);
+});
 
 app.get("/", (req, res) => {
   res.send("Books API is running");

@@ -10,8 +10,17 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1",
-    "swagger-jsdoc": "^6.2.8",
+    "express": "^5.3.0",
+    "swagger-jsdoc": "^6.3.0",
     "swagger-ui-express": "^5.0.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poornimadevirengaraja/books-api-main.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/poornimadevirengaraja/books-api-main/issues"
+  },
+  "homepage": "https://github.com/poornimadevirengaraja/books-api-main#readme"
 }
